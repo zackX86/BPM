@@ -16,7 +16,7 @@ Have fun :)
 To install and run BPM you will need :
 
 * Any GNU/Linux / BSD distribution that support bash and curl
-* Bash
+* bash
 * curl
 * git (optional)
 
